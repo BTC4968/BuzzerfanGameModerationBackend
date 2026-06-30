@@ -1,0 +1,12 @@
+{
+  "common.save": "सहेजें",
+  "common.cancel": "रद्द करें",
+  "common.delete": "हटाएं",
+  "common.edit": "संपादित करें",
+  "common.loading": "लोड हो रहा है...",
+  "publishing.title": "पोस्ट प्रकाशित करें",
+  "publishing.connectAccount": "खाता कनेक्ट करें",
+  "systemConfig.title": "सिस्टम कॉन्फ़िगरेशन",
+  "gameMapper.title": "Game Mapper",
+  "organisation.squad.addMember": "टीम सदस्य जोड़ें"
+}

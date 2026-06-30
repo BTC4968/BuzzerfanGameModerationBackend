@@ -1,0 +1,55 @@
+{
+  "name": "buzzer-game-moderation-backend",
+  "version": "1.1.0",
+  "description": "Backend API for Buzzer Game Moderation Console",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "tsc --noEmit",
+    "seed": "tsx seed/seed.ts",
+    "migrate": "tsx src/config/database.ts",
+    "release": "npx -y commit-and-tag-version@12.7.3",
+    "release:dry": "npx -y commit-and-tag-version@12.7.3 --dry-run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Buzzer-Team/buzzer-game-moderation-backend.git"
+  },
+  "keywords": [],
+  "author": "Rohit Pani",
+  "license": "ISC",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.17.3",
+    "@vercel/blob": "^0.27.0",
+    "adm-zip": "^0.5.16",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.0.2",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.7",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.0.0",
+    "@types/supertest": "^7.2.0",
+    "@types/uuid": "^10.0.0",
+    "supertest": "^7.2.2",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.7"
+  }
+}

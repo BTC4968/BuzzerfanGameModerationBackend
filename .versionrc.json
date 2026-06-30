@@ -1,0 +1,18 @@
+{
+  "types": [
+    { "type": "feat", "section": "Added" },
+    { "type": "fix", "section": "Fixed" },
+    { "type": "perf", "section": "Changed" },
+    { "type": "refactor", "section": "Changed" },
+    { "type": "revert", "section": "Changed" },
+    { "type": "docs", "hidden": true },
+    { "type": "style", "hidden": true },
+    { "type": "test", "hidden": true },
+    { "type": "build", "hidden": true },
+    { "type": "ci", "hidden": true },
+    { "type": "chore", "hidden": true }
+  ],
+  "commitUrlFormat": "https://github.com/Buzzer-Team/buzzer-game-moderation-backend/commit/{{hash}}",
+  "compareUrlFormat": "https://github.com/Buzzer-Team/buzzer-game-moderation-backend/compare/{{previousTag}}...{{currentTag}}",
+  "issueUrlFormat": "https://github.com/Buzzer-Team/buzzer-game-moderation-backend/issues/{{id}}"
+}

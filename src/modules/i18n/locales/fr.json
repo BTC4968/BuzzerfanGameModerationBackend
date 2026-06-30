@@ -1,0 +1,12 @@
+{
+  "common.save": "Enregistrer",
+  "common.cancel": "Annuler",
+  "common.delete": "Supprimer",
+  "common.edit": "Modifier",
+  "common.loading": "Chargement...",
+  "publishing.title": "Publier un post",
+  "publishing.connectAccount": "Connecter un compte",
+  "systemConfig.title": "Configuration du système",
+  "gameMapper.title": "Game Mapper",
+  "organisation.squad.addMember": "Ajouter un membre de l'effectif"
+}

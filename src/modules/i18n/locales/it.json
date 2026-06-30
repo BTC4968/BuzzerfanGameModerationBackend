@@ -1,0 +1,12 @@
+{
+  "common.save": "Salva",
+  "common.cancel": "Annulla",
+  "common.delete": "Elimina",
+  "common.edit": "Modifica",
+  "common.loading": "Caricamento...",
+  "publishing.title": "Pubblica un post",
+  "publishing.connectAccount": "Collega account",
+  "systemConfig.title": "Configurazione di sistema",
+  "gameMapper.title": "Game Mapper",
+  "organisation.squad.addMember": "Aggiungi membro della rosa"
+}
